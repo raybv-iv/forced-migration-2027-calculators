@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lemon Squeezy March 31, 2027 Shutdown MoR Net-Keep Calculator &amp; Webhook Mapper | RBVIV Systems</title>
+  <meta name="description" content="Compare Stripe Managed Payments (6.4% + $0.30) against Creem (3.9% + $0.40), Dodo Payments (4.0% + $0.40), Polar Starter ($0/mo 5.0% + $0.50), and Freemius (3.8% to 0.5%) ahead of the March 31, 2027 Lemon Squeezy shutdown.">
+  <meta name="author" content="RBVIV Systems">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "RBVIV Systems",
+        "url": "https://github.com/raybv-iv",
+        "email": "ops@rbviv-x402.workers.dev"
+      },
+      {
+        "@type": "WebApplication",
+        "name": "Lemon Squeezy March 31, 2027 Shutdown MoR Net-Keep Calculator & Webhook Mapper",
+        "url": "https://raybv-iv.github.io/forced-migration-2027-calculator-network/lemon-squeezy-migration.html",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Any",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do Merchant of Record fees compare after the March 31, 2027 Lemon Squeezy shutdown?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Default migration to Stripe Managed Payments combines 2.9% + $0.30 card processing with a 3.5% MoR tax/compliance fee (6.4% + $0.30 baseline before 1.5% international surcharges). Dedicated MoR alternatives charge lower all-in rates: Creem charges 3.9% + $0.40 ($0/mo), Dodo Payments charges 4.0% + $0.40 ($0/mo), Polar Starter charges 5.0% + $0.50 ($0/mo), and Freemius steps platform share down from 3.8% toward 0.5% at high volume."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What changes in webhook verification when migrating off Lemon Squeezy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lemon Squeezy signs JSON:API payloads using an X-Signature HMAC-SHA256 header with meta.event_name values like order_created and subscription_updated. Stripe Managed Payments uses timestamped Stripe-Signature headers, Creem uses creem-signature, and Dodo Payments and Polar adopt the Standard Webhooks specification (webhook-id, webhook-timestamp, webhook-signature)."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-page="lemon-squeezy">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="./index.html">
+        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="#1E293B"/>
+          <path d="M8 9L18 28L23 18.5L13.5 9H8Z" fill="#38BDF8"/>
+          <path d="M28 9L18 28L23 18.5L28 9Z" fill="#2DD4BF"/>
+        </svg>
+        <span>RBVIV Systems • 2027 Forced-Migration Network</span>
+      </a>
+      <nav class="nav-links" aria-label="Migration Calculators"><a href="./index.html" class="">2027 Migration Hub</a><a href="./lemon-squeezy-migration.html" class="active">Lemon Squeezy → MoR</a><a href="./udemy-to-skool-circle.html" class="">Udemy 15% → Skool/Circle</a><a href="./atlassian-connect-to-forge.html" class="">Connect EoL → Forge</a><a href="./vacasa-str-exit.html" class="">Vacasa STR Exit</a></nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <h1>Lemon Squeezy March 31, 2027 Shutdown: MoR Net-Keep Calculator &amp; Webhook Mapper</h1>
+      <p>Audit your annual net revenue keep across Stripe Managed Payments (6.4% + $0.30), Creem (3.9% + $0.40), Dodo Payments (4.0% + $0.40), Polar Starter ($0/mo, 5.0% + $0.50), and Freemius (3.8% → 0.5%), then map your JSON:API webhooks in one click.</p>
+    </section>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>SaaS / Digital Product Volume Inputs</h2>
+        <div class="form-group">
+          <label for="lsMonthlyGmv">Monthly Gross Merchandise Volume ($ USD)</label>
+          <input type="number" id="lsMonthlyGmv" value="35000" min="100" step="500">
+        </div>
+        <div class="form-group">
+          <label for="lsAov">Average Transaction / Subscription Value ($ USD)</label>
+          <input type="number" id="lsAov" value="49" min="1" step="1">
+        </div>
+        <div class="form-group">
+          <label for="lsIntlPct">Non-Domestic / Cross-Border Customer Share (%)</label>
+          <input type="number" id="lsIntlPct" value="55" min="0" max="100" step="5">
+          <span class="hint">Models +1.5% international FX/card surcharge on Stripe Managed &amp; legacy LS.</span>
+        </div>
+        <div class="form-group">
+          <label for="lsFreemiusMode">Freemius Fee Modeling Mode (3.8% → 0.5%)</label>
+          <select id="lsFreemiusMode">
+            <option value="all_in" selected>All-In (3.8%→0.5% progressive MoR tier + 2.9%+$0.30 gateway)</option>
+            <option value="mor_fixed">MoR Schedule Only (3.8%→0.5% progressive tier + $0.50 fixed)</option>
+          </select>
+        </div>
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" id="lsDownloadMd">Download MoR Audit (.md)</button>
+          <button type="button" class="btn btn-outline" id="lsDownloadCsv">Download CSV Table (.csv)</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Live Annual Net-Keep Comparison</h2>
+        <div class="kpi-row">
+          <div class="kpi">
+            <div class="kpi-label">Annual Savings vs. Stripe Managed</div>
+            <div class="kpi-val good" id="lsSavingsKpi">$12,670</div>
+            <div class="kpi-sub" id="lsBestProviderSub">Best Net-Keep: Creem</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Shutdown Countdown</div>
+            <div class="kpi-val bad" id="lsCountdownKpi">104 Days</div>
+            <div class="kpi-sub">Deadline: March 31, 2027</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Live Merchant of Record Fee &amp; Net-Keep Output (Annualized)</caption>
+            <thead>
+              <tr>
+                <th scope="col">MoR Provider</th>
+                <th scope="col">Rate Formula</th>
+                <th scope="col" class="num">Annual Fees</th>
+                <th scope="col" class="num">Eff. Rate</th>
+                <th scope="col" class="num">Annual Net Keep</th>
+              </tr>
+            </thead>
+            <tbody id="lsLiveBody">
+              <tr><td>Creem</td><td>3.9% + $0.40</td><td class="num">$19,809</td><td class="num">4.72%</td><td class="num">$400,191</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>Interactive Lemon Squeezy Webhook JSON Migration Mapper</h2>
+      <div class="grid-2">
+        <div>
+          <div class="form-group">
+            <label for="whTargetProvider">Target MoR Webhook Schema</label>
+            <select id="whTargetProvider">
+              <option value="creem" selected>Creem (checkout.completed / creem-signature)</option>
+              <option value="dodo_payments">Dodo Payments (Standard Webhooks / payment.succeeded)</option>
+              <option value="polar_starter">Polar Starter (Standard Webhooks / order.created)</option>
+              <option value="stripe_managed">Stripe Managed Payments (checkout.session.completed / Stripe-Signature)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="whInputJson">Source Lemon Squeezy JSON:API Webhook Payload</label>
+            <textarea id="whInputJson" class="code-box">{
+  "meta": {
+    "event_name": "order_created",
+    "custom_data": { "tenant_id": "org_9481", "plan_tier": "pro_annual" }
+  },
+  "data": {
+    "type": "orders",
+    "id": "8841209",
+    "attributes": {
+      "store_id": 41290,
+      "user_name": "Acme Engineering",
+      "user_email": "billing@acme-eng.io",
+      "currency": "USD",
+      "total": 14900,
+      "status": "paid",
+      "variant_id": 992014
+    }
+  }
+}</textarea>
+          </div>
+        </div>
+        <div>
+          <div class="form-group">
+            <label for="whOutputJson">Mapped Target Webhook Payload &amp; Signature Header Spec</label>
+            <textarea id="whOutputJson" class="code-box" readonly></textarea>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="whCopyBtn">Copy Mapped JSON Spec</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2027 Merchant of Record (MoR) Factual Pricing &amp; Feature Reference Table</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Merchant of Record Pricing Formulas &amp; Payout Mechanics for SaaS Migrations (2026–2027)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Platform</th>
+              <th scope="col">Monthly Base</th>
+              <th scope="col">Transaction Rate</th>
+              <th scope="col">Global VAT/GST Sales Tax Filing</th>
+              <th scope="col">Webhook Spec</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Stripe Managed Payments</td><td>$0/mo</td><td>6.4% + $0.30 (+1.5% international FX/card)</td><td>Included via Managed Payments add-on</td><td>Stripe-Signature HMAC</td></tr>
+            <tr><td>Creem</td><td>$0/mo</td><td>3.9% + $0.40 all-in</td><td>Full global MoR filing included</td><td>creem-signature HMAC</td></tr>
+            <tr><td>Dodo Payments</td><td>$0/mo</td><td>4.0% + $0.40 all-in</td><td>Full global MoR + 30+ local APMs</td><td>Standard Webhooks</td></tr>
+            <tr><td>Polar Starter</td><td>$0/mo</td><td>5.0% + $0.50</td><td>Full MoR + GitHub/License entitlements</td><td>Standard Webhooks</td></tr>
+            <tr><td>Freemius</td><td>$0/mo</td><td>3.8% → 0.5% progressive volume tier</td><td>Full MoR for SaaS, WP &amp; desktop software</td><td>X-Signature HMAC</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container header-row">
+      <div>
+        <strong>RBVIV Systems</strong> • Forced-Migration 2027 Economics &amp; Schema Tooling v2.0.0<br>
+        Contact: <a href="mailto:ops@rbviv-x402.workers.dev">ops@rbviv-x402.workers.dev</a> • GitHub: <a href="https://github.com/raybv-iv" target="_blank" rel="noopener">https://github.com/raybv-iv</a>
+      </div>
+      <div>Zero-cost static deployment ($0.00/mo) on Cloudflare Pages &amp; GitHub Pages • 100% Client-Side Execution</div>
+    </div>
+  </footer>
+  <script src="./assets/engine.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

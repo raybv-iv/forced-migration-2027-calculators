@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atlassian Connect Jan 31, 2027 EoL vs. Pure-Forge 0% Commission &amp; Seat-Matching Calculator | RBVIV Systems</title>
+  <meta name="description" content="Calculate Atlassian Marketplace vendor net revenue uplift migrating from Atlassian Connect (Jan 31, 2027 EoL, 25% commission + AWS infra) to Pure-Forge (0% commission incentive tier + Host-Tier Seat-Matching).">
+  <meta name="author" content="RBVIV Systems">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "RBVIV Systems",
+        "url": "https://github.com/raybv-iv",
+        "email": "ops@rbviv-x402.workers.dev"
+      },
+      {
+        "@type": "WebApplication",
+        "name": "Atlassian Connect Jan 31, 2027 EoL vs Pure-Forge 0% Commission & Seat-Matching Calculator",
+        "url": "https://raybv-iv.github.io/forced-migration-2027-calculator-network/atlassian-connect-to-forge.html",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do Pure-Forge commission tiers and Host-Tier Seat-Matching impact Atlassian Marketplace vendors by January 31, 2027?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As Atlassian Connect reaches its January 31, 2027 End-of-Life milestone, legacy Connect apps incur up to 25% Marketplace revenue share plus self-hosted cloud infrastructure and SOC2 audit costs. Migrating to Pure-Forge ('Runs on Atlassian') unlocks 0% commission incentives on eligible first-$1M Forge revenue, eliminates external compute hosting within Forge quotas, and aligns app licensing with parent Jira/Confluence host-tier seat counts."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-page="atlassian">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="./index.html">
+        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="#1E293B"/>
+          <path d="M8 9L18 28L23 18.5L13.5 9H8Z" fill="#38BDF8"/>
+          <path d="M28 9L18 28L23 18.5L28 9Z" fill="#2DD4BF"/>
+        </svg>
+        <span>RBVIV Systems • 2027 Forced-Migration Network</span>
+      </a>
+      <nav class="nav-links" aria-label="Migration Calculators"><a href="./index.html" class="">2027 Migration Hub</a><a href="./lemon-squeezy-migration.html" class="">Lemon Squeezy → MoR</a><a href="./udemy-to-skool-circle.html" class="">Udemy 15% → Skool/Circle</a><a href="./atlassian-connect-to-forge.html" class="active">Connect EoL → Forge</a><a href="./vacasa-str-exit.html" class="">Vacasa STR Exit</a></nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <h1>Atlassian Connect Jan 31, 2027 EoL vs. Pure-Forge 0% Commission &amp; Seat-Matching Calculator</h1>
+      <p>Quantify 12-month and 36-month Marketplace vendor net revenue expansion when migrating off legacy Connect (25% commission + external AWS/SOC2 overhead) onto Pure-Forge ("Runs on Atlassian") with Host-Tier Seat-Matching.</p>
+    </section>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>Marketplace App Licensing &amp; Infra Inputs</h2>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="atCurrentSeats">Avg. Billed App Seats / Install</label>
+            <input type="number" id="atCurrentSeats" value="350" min="10" step="10">
+          </div>
+          <div class="form-group">
+            <label for="atHostSeats">Avg. Parent Jira/Confluence Host Seats</label>
+            <input type="number" id="atHostSeats" value="1000" min="10" step="50">
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="atSeatPrice">Monthly Per-Seat List Price ($ USD)</label>
+            <input type="number" id="atSeatPrice" value="3.50" min="0.25" step="0.25">
+          </div>
+          <div class="form-group">
+            <label for="atInstalls">Active Paid Enterprise Installs</label>
+            <input type="number" id="atInstalls" value="20" min="1" step="1">
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="atInfraMonthly">Legacy Connect AWS/SOC2 Cost ($/mo)</label>
+            <input type="number" id="atInfraMonthly" value="1500" min="0" step="100">
+          </div>
+          <div class="form-group">
+            <label for="atMigCost">One-Time Forge Engineering Budget ($)</label>
+            <input type="number" id="atMigCost" value="18000" min="0" step="1000">
+          </div>
+        </div>
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" id="atDownloadMd">Download Forge Migration Business Case (.md)</button>
+          <button type="button" class="btn btn-outline" id="atDownloadCsv">Download CSV Financial Model (.csv)</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Connect vs. Pure-Forge Net Payout Readout</h2>
+        <div class="kpi-row">
+          <div class="kpi">
+            <div class="kpi-label">Annual Net Developer Uplift</div>
+            <div class="kpi-val good" id="atUpliftKpi">+$445,300</div>
+            <div class="kpi-sub" id="atPaybackSub">Migration payback: 0.5 months</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Connect EoL Countdown</div>
+            <div class="kpi-val bad" id="atCountdownKpi">45 Days</div>
+            <div class="kpi-sub">Deadline: January 31, 2027</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Annual Vendor Economics: Legacy Connect vs. Pure-Forge</caption>
+            <thead>
+              <tr>
+                <th scope="col">Line Item</th>
+                <th scope="col" class="num">Legacy Connect (25% Tier)</th>
+                <th scope="col" class="num">Pure-Forge (Runs on Atlassian)</th>
+              </tr>
+            </thead>
+            <tbody id="atLiveBody">
+              <tr><td>Gross Marketplace Billings</td><td class="num">$294,000</td><td class="num">$648,900</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>Atlassian Connect vs. Pure-Forge Technical &amp; Commercial Reference Matrix</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Factual Comparison of Legacy Atlassian Connect (`atlassian-connect.json`) vs. Pure-Forge (`manifest.yml`)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Dimension</th>
+              <th scope="col">Atlassian Connect (EoL Jan 31, 2027)</th>
+              <th scope="col">Pure-Forge ("Runs on Atlassian")</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Marketplace Commission</td><td>Up to 25% standard non-incentive rev-share</td><td>0% eligible Forge incentive tier (first $1M) / 15% tiered</td></tr>
+            <tr><td>Hosting &amp; Data Residency</td><td>Vendor-operated AWS/GCP + external DB egress</td><td>Atlassian-hosted FaaS + Forge SQL/KVS automatic data residency</td></tr>
+            <tr><td>Seat Licensing Alignment</td><td>Historical partial-tier or legacy user workarounds</td><td>Strict Host-Tier Seat-Matching across parent Jira/Confluence instance</td></tr>
+            <tr><td>Enterprise Trust Badge</td><td>Self-attested security questionnaire</td><td>Automatic "Runs on Atlassian" zero-egress badge</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container header-row">
+      <div>
+        <strong>RBVIV Systems</strong> • Forced-Migration 2027 Economics &amp; Schema Tooling v2.0.0<br>
+        Contact: <a href="mailto:ops@rbviv-x402.workers.dev">ops@rbviv-x402.workers.dev</a> • GitHub: <a href="https://github.com/raybv-iv" target="_blank" rel="noopener">https://github.com/raybv-iv</a>
+      </div>
+      <div>Zero-cost static deployment ($0.00/mo) on Cloudflare Pages &amp; GitHub Pages • 100% Client-Side Execution</div>
+    </div>
+  </footer>
+  <script src="./assets/engine.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vacasa / Casago Full-Service STR (40%–50% Fee Drag) vs. Half-Service &amp; TIDY 3.9% Exit Calculator | RBVIV Systems</title>
+  <meta name="description" content="Expose the 40% to 50% stacked fee drag on Vacasa and Casago full-service vacation rental contracts vs. 10% half-service co-hosts and 3.9% TIDY AI self-managed operations.">
+  <meta name="author" content="RBVIV Systems">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "RBVIV Systems",
+        "url": "https://github.com/raybv-iv",
+        "email": "ops@rbviv-x402.workers.dev"
+      },
+      {
+        "@type": "WebApplication",
+        "name": "Vacasa / Casago STR Stacked Fee Drag vs Half-Service (10%) & TIDY (3.9%) Owner Recovery Calculator",
+        "url": "https://raybv-iv.github.io/forced-migration-2027-calculator-network/vacasa-str-exit.html",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Any",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why does full-service STR management (Vacasa / Casago) reach 40% to 50% effective fee drag?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "While nominal full-service STR management contracts quote 25% to 35% of nightly rent, managers frequently retain 100% of guest-facing booking/administration fees (10% to 15%) and mark up guest-paid turnover cleaning fees by 25% to 40% above actual local cleaner payouts, pushing total effective fee capture to 40%–50% of net guest spend after cleaning labor. Moving to a 10% half-service manager or a 3.9% TIDY automated turnover stack + $55/mo PMS recovers $20,000+ per year on an $85,000 STR."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-page="vacasa">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="./index.html">
+        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="#1E293B"/>
+          <path d="M8 9L18 28L23 18.5L13.5 9H8Z" fill="#38BDF8"/>
+          <path d="M28 9L18 28L23 18.5L28 9Z" fill="#2DD4BF"/>
+        </svg>
+        <span>RBVIV Systems • 2027 Forced-Migration Network</span>
+      </a>
+      <nav class="nav-links" aria-label="Migration Calculators"><a href="./index.html" class="">2027 Migration Hub</a><a href="./lemon-squeezy-migration.html" class="">Lemon Squeezy → MoR</a><a href="./udemy-to-skool-circle.html" class="">Udemy 15% → Skool/Circle</a><a href="./atlassian-connect-to-forge.html" class="">Connect EoL → Forge</a><a href="./vacasa-str-exit.html" class="active">Vacasa STR Exit</a></nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <h1>Vacasa / Casago Full-Service STR (40%–50% Stacked Fee Drag) Owner Recovery Calculator</h1>
+      <p>Audit your true effective take-rate across nominal management commissions, non-shared guest booking fees, and turnover cleaning markups—and compare net owner cash flow under 10% Half-Service and 3.9% TIDY AI Self-Management.</p>
+    </section>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>Property Revenue &amp; Fee Structure Inputs</h2>
+        <div class="form-group">
+          <label for="vcAnnualRent">Annual Gross Nightly Rental Revenue ($ USD)</label>
+          <input type="number" id="vcAnnualRent" value="85000" min="10000" step="2500">
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="vcTurnovers">Guest Turnovers / Year</label>
+            <input type="number" id="vcTurnovers" value="42" min="5" step="1">
+          </div>
+          <div class="form-group">
+            <label for="vcCleanerCost">Direct Local Cleaner Cost / Turn ($)</label>
+            <input type="number" id="vcCleanerCost" value="165" min="40" step="5">
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="vcMgmtPct">Nominal Management Commission (%)</label>
+            <input type="number" id="vcMgmtPct" value="30" min="18" max="45" step="1">
+          </div>
+          <div class="form-group">
+            <label for="vcAdminPct">Non-Shared Guest Booking Fee (%)</label>
+            <input type="number" id="vcAdminPct" value="12" min="5" max="20" step="1">
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="vcCleanMarkupPct">Manager Cleaning Fee Markup (%)</label>
+            <input type="number" id="vcCleanMarkupPct" value="32" min="10" max="60" step="2">
+          </div>
+          <div class="form-group">
+            <label for="vcCapRate">Market Cap Rate for Valuation Uplift (%)</label>
+            <input type="number" id="vcCapRate" value="7.0" min="3.5" max="14" step="0.25">
+          </div>
+        </div>
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" id="vcDownloadMd">Download Owner Exit Audit (.md)</button>
+          <button type="button" class="btn btn-outline" id="vcDownloadCsv">Download CSV Cash-Flow Table (.csv)</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>STR Owner Net Cash-Flow &amp; Asset Value Recovery</h2>
+        <div class="kpi-row">
+          <div class="kpi">
+            <div class="kpi-label">True Stacked Full-Service Drag</div>
+            <div class="kpi-val bad" id="vcDragKpi">41.9%</div>
+            <div class="kpi-sub" id="vcCaptureSub">$41,222 captured by manager</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Annual Cash Recovered (TIDY 3.9%)</div>
+            <div class="kpi-val good" id="vcRecoveredKpi">+$27,315/yr</div>
+            <div class="kpi-sub" id="vcValuationSub">+$390,214 implied cap-rate value</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Annual STR Operating Model Comparison</caption>
+            <thead>
+              <tr>
+                <th scope="col">Operating Model</th>
+                <th scope="col" class="num">Total Mgmt &amp; Tech Fees</th>
+                <th scope="col" class="num">Effective Drag</th>
+                <th scope="col" class="num">Annual Owner Net</th>
+                <th scope="col" class="num">5-Year Owner Net</th>
+              </tr>
+            </thead>
+            <tbody id="vcLiveBody">
+              <tr><td>Vacasa / Casago Full-Service</td><td class="num">$39,139</td><td class="num">40.2%</td><td class="num">$58,281</td><td class="num">$291,405</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>Short-Term Rental Management Fee Structure Benchmark Table</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Factual Breakdown of Full-Service STR Managers vs. 10% Half-Service vs. 3.9% AI Self-Managed</caption>
+          <thead>
+            <tr>
+              <th scope="col">Fee Component</th>
+              <th scope="col">Vacasa / Casago Legacy Full-Service</th>
+              <th scope="col">Half-Service Co-Host (10%)</th>
+              <th scope="col">AI Self-Managed (TIDY 3.9% + PMS)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Base Management Commission</td><td>25% – 35% of nightly rent</td><td>10% of gross booking revenue</td><td>0% commission ($55/mo flat PMS + PriceLabs)</td></tr>
+            <tr><td>Guest Admin / Booking Fee</td><td>10% – 15% retained 100% by manager</td><td>Flows to owner gross revenue</td><td>Flows 100% to owner gross revenue</td></tr>
+            <tr><td>Turnover Cleaning Spread</td><td>25% – 40% markup above cleaner payout</td><td>Pass-through at exact local cleaner rate</td><td>TIDY 3.9% automated cleaner dispatch + QA</td></tr>
+            <tr><td>Contract Lock-In Notice</td><td>30 to 90 days + penalty on future bookings</td><td>30 days flexible</td><td>Immediate owner-controlled</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container header-row">
+      <div>
+        <strong>RBVIV Systems</strong> • Forced-Migration 2027 Economics &amp; Schema Tooling v2.0.0<br>
+        Contact: <a href="mailto:ops@rbviv-x402.workers.dev">ops@rbviv-x402.workers.dev</a> • GitHub: <a href="https://github.com/raybv-iv" target="_blank" rel="noopener">https://github.com/raybv-iv</a>
+      </div>
+      <div>Zero-cost static deployment ($0.00/mo) on Cloudflare Pages &amp; GitHub Pages • 100% Client-Side Execution</div>
+    </div>
+  </footer>
+  <script src="./assets/engine.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

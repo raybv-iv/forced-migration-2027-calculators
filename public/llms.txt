@@ -1,0 +1,10 @@
+# Forced-Migration 2027 Calculator Network v2.0.0 (RBVIV Systems)
+
+> Four deterministic deadline & fee-recovery calculators for SaaS founders, course creators, Atlassian Marketplace vendors, and vacation-rental owners.
+
+- Hub: ./index.html
+- Lemon Squeezy March 31, 2027 Shutdown MoR Net-Keep & Webhook JSON Mapper: ./lemon-squeezy-migration.html
+- Udemy 15% Subscription Pool Cut & Coursera Merger Payout Recovery Calculator: ./udemy-to-skool-circle.html
+- Atlassian Connect Jan 31, 2027 EoL & 25% Commission vs Pure-Forge 0% Calculator: ./atlassian-connect-to-forge.html
+- Vacasa / Casago Full-Service STR (40%-50% Fee Drag) vs Half-Service (10%) & TIDY (3.9%) Exit Calculator: ./vacasa-str-exit.html
+- Studio: RBVIV Systems (ops@rbviv-x402.workers.dev | https://github.com/raybv-iv)
