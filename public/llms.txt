@@ -8,3 +8,6 @@
 - Atlassian Connect Jan 31, 2027 EoL & 25% Commission vs Pure-Forge 0% Calculator: ./atlassian-connect-to-forge.html
 - Vacasa / Casago Full-Service STR (40%-50% Fee Drag) vs Half-Service (10%) & TIDY (3.9%) Exit Calculator: ./vacasa-str-exit.html
 - Studio: RBVIV Systems (ops@rbviv-x402.workers.dev | https://github.com/raybv-iv)
+- Live Paid Apify WCAG/EAA Auditor: https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor
+- Live Paid Apify CFTC & Event-Contract Clash Matrix: https://apify.com/rbviv-systems/cftc-cot-and-event-rule-clashes
+- Live Paid Apify IPv4 ARIN Pre-Escrow Auditor: https://apify.com/rbviv-systems/ipv4-arin-pre-escrow-hygiene
