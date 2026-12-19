@@ -1,0 +1,44 @@
+{
+  "ucp_version": "2026-12",
+  "merchant": {
+    "name": "RBVIV Systems",
+    "contact": "https://github.com/raybv-iv",
+    "intake_url": "https://github.com/raybv-iv/forced-migration-2027-calculators/issues",
+    "repo_slug": "raybv-iv/forced-migration-2027-calculators",
+    "llms_txt_path": "/llms.txt",
+    "ucp_manifest_path": "/.well-known/ucp.json",
+    "zero_pii": true
+  },
+  "agent_protocols": [
+    "UCP-1.0",
+    "ACP-1.0",
+    "MCP-2025-11-25",
+    "x402-Base-USDC"
+  ],
+  "catalog": [
+    {
+      "sku": "rbviv-forced-migration-2027-calculators-interactive-preview",
+      "name": "RBVIV Systems \u2014 Forced-Migration 2027 Calculator Network (Interactive Web Preview)",
+      "price": "0.00",
+      "currency": "USD",
+      "availability": "InStock",
+      "endpoint": "https://raybv-iv.github.io/forced-migration-2027-calculators/"
+    },
+    {
+      "sku": "rbviv-forced-migration-2027-calculators-mcp-call",
+      "name": "RBVIV Systems \u2014 Forced-Migration 2027 Calculator Network (Metered x402 MCP Call)",
+      "price": "0.015",
+      "currency": "USD",
+      "availability": "InStock",
+      "endpoint": "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp"
+    },
+    {
+      "sku": "rbviv-forced-migration-2027-calculators-apify-batch",
+      "name": "RBVIV Systems \u2014 Forced-Migration 2027 Calculator Network (Apify PPE Batch)",
+      "price": "0.025",
+      "currency": "USD",
+      "availability": "InStock",
+      "endpoint": "https://apify.com/rbviv-systems/atlassian-connect-eol-app-gap"
+    }
+  ]
+}
