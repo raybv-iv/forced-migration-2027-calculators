@@ -12,5 +12,5 @@ Four high-intent 2027 deadline & take-rate migration tools built by **RBVIV Syst
 ## Studio Identity
 - **Author:** `RBVIV Systems`
 - **Git Author:** `RBVIV Systems <290066404+raybv-iv@users.noreply.github.com>`
-- **Email:** `ops@rbviv-x402.workers.dev`
+- **Email:** `https://github.com/raybv-iv`
 - **GitHub:** `https://github.com/raybv-iv`
