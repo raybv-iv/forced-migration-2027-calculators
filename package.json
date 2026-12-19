@@ -1,10 +1,10 @@
 {
-  "name": "forced-migration-2027-calculators",
+  "name": "forced-migration-2027-calculator-network",
   "version": "2.0.0",
   "description": "Four high-intent 2027 deadline migration calculators: Lemon Squeezy MoR + Webhook Mapper, Udemy 15% Cut to Skool/Circle, Atlassian Connect EoL to Pure-Forge, and Vacasa STR Owner Exit.",
   "repository": {
     "type": "git",
-    "url": "https://github.com/raybv-iv/forced-migration-2027-calculators.git"
+    "url": "https://github.com/raybv-iv/forced-migration-2027-calculator-network.git"
   },
   "author": "RBVIV Systems <290066404+raybv-iv@users.noreply.github.com>",
   "license": "MIT",
