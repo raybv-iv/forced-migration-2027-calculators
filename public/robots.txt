@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://raybv-iv.github.io/forced-migration-2027-calculators/sitemap.xml
+Sitemap: https://raybv-iv.github.io/forced-migration-2027-calculator-network/sitemap.xml
