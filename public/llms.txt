@@ -1,15 +1,14 @@
-# 2027 Forced Migration & EOL Fee Cliff Calculator — RBVIV Systems
-> Contrast punitive extended-maintenance surcharges and compliance outage risk against phased 2026–2027 cutover waves.
+# Forced-Migration 2027 Calculator Network v2.0.0 (RBVIV Systems)
 
-## Canonical Interactive & Machine Endpoints
-- Interactive Scenario Calculator: https://raybv-iv.github.io/forced-migration-2027-calculators/
-- Agent-Readiness, JSON-LD & MCP Spec: https://raybv-iv.github.io/forced-migration-2027-calculators/agent-readiness.html
-- Companion Apify Store PPE Actor (iPp0TUXFvDgue6bv9): https://console.apify.com/actors/iPp0TUXFvDgue6bv9/input
-- Live Base USDC x402 API ($0.015/call): https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/v1/migration-2027/eol-cliff
-- Turnkey Enterprise Implementation ($1,500-$3,500): mailto:ops@rbviv-x402.workers.dev
+> Four deterministic deadline & fee-recovery calculators for SaaS founders, course creators, Atlassian Marketplace vendors, and vacation-rental owners.
 
-## Included Zero-Friction Capabilities
-- 3 real-world 1-click buyer presets with live sensitivity sliders
-- >1,000x ROI risk-versus-verification benchmark bar
-- 1-click JSON-LD / executive brief clipboard export
-- Direct MCP server bridge via `@apify/actors-mcp-server --actors iPp0TUXFvDgue6bv9`
+- Hub: ./index.html
+- Lemon Squeezy March 31, 2027 Shutdown MoR Net-Keep & Webhook JSON Mapper: ./lemon-squeezy-migration.html
+- Udemy 15% Subscription Pool Cut & Coursera Merger Payout Recovery Calculator: ./udemy-to-skool-circle.html
+- Atlassian Connect Jan 31, 2027 EoL & 25% Commission vs Pure-Forge 0% Calculator: ./atlassian-connect-to-forge.html
+- Vacasa / Casago Full-Service STR (40%-50% Fee Drag) vs Half-Service (10%) & TIDY (3.9%) Exit Calculator: ./vacasa-str-exit.html
+- Studio: RBVIV Systems (https://github.com/raybv-iv | https://github.com/raybv-iv)
+- Live Paid Apify WCAG/EAA Auditor: https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor
+- Live Paid Apify CFTC & Event-Contract Clash Matrix: https://apify.com/rbviv-systems/cftc-cot-and-event-rule-clashes
+- Live Paid Apify IPv4 ARIN Pre-Escrow Auditor: https://apify.com/rbviv-systems/ipv4-arin-pre-escrow-hygiene
+- UCP Discovery: https://raybv-iv.github.io/forced-migration-2027-calculators/.well-known/ucp.json
