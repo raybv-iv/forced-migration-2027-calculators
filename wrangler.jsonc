@@ -1,6 +1,6 @@
 {
   // Cloudflare Pages zero-cost static hosting configuration ($0.00/month)
-  "name": "forced-migration-2027-calculators",
+  "name": "forced-migration-2027-calculator-network",
   "compatibility_date": "2026-12-17",
   "pages_build_output_dir": "./public"
 }
