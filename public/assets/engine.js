@@ -8,7 +8,7 @@
  *  (d) Vacasa / Casago Full-Service STR (40%-50% Stacked Fee Drag) vs. Half-Service (10%) & AI Self-Managed (TIDY 3.9%)
  *
  * Author: RBVIV Systems <290066404+raybv-iv@users.noreply.github.com>
- * Contact: ops@rbviv-x402.workers.dev
+ * Contact: https://github.com/raybv-iv
  * GitHub: https://github.com/raybv-iv
  */
 (function (root, factory) {
